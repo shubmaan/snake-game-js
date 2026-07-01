@@ -1,0 +1,391 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    /* background-color */
+
+    --bg-primary-color: #1f1c1f;
+    --bg-secondary-color: #611618;
+    --bg-accent-color: #40191c;
+
+    --bg-fill-color: #9eb708;
+
+    --bg-food-color: #c30e0e;
+    --btn-color: #8b1416;
+
+    --border-color: #243447;
+
+    /* text color */
+
+    --text-primary-color: #e40b0b;
+
+    /* space variables */
+
+    --space-xs: 0.25rem; /* 4px */
+    --space-sm: 0.5rem; /* 8px */
+    --space-md: 1rem; /* 16px */
+    --space-lg: 1.5rem; /* 24px */
+    --space-xl: 2rem; /* 32px */
+    --space-2xl: 2.5rem; /* 40px */
+    --space-3xl: 3rem; /* 48px */
+}
+
+body,
+html {
+    height: 100vh;
+    width: 100vw;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-primary-color);
+    color: var(--text-primary-color);
+}
+
+.container {
+    width: 90vw;
+    height: 95vh;
+    background-color: var(--bg-secondary-color);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    border-radius: var(--space-sm);
+}
+
+.PressStart2P {
+    font-family: "Press Start 2P";
+}
+
+#total-score,
+#score,
+#time,
+#level {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.5rem;
+}
+.info {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.scoreBoard {
+    height: 3rem;
+    width: 100%;
+    padding: var(--space-xs);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 1.5rem;
+}
+
+.levelBoard {
+    height: 4rem;
+
+    width: 100%;
+    padding: var(--space-xs);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+#tittle {
+    width: 100vw;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+.rulesNdControls {
+    width: 85vw;
+    display: flex;
+    justify-content: space-around;
+}
+.gameControlsInfoLi,
+.gameRules-rule {
+    list-style: none;
+    font-size: 1rem;
+}
+
+#level {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+}
+.level-text,
+#level {
+    font-size: 2rem;
+}
+
+.board {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 95%;
+    height: 80%;
+    background-color: var(--bg-accent-color);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    margin: auto;
+    border-radius: var(--space-sm);
+}
+
+.main-game-ground {
+    border: 1px solid var(--border-color);
+    width: 95%;
+    height: 95%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(25px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(25px, 1fr));
+    user-select: none;
+}
+.block {
+    font-size: 8px;
+    min-width: 25px;
+    min-height: 25px;
+    border: 1px solid var(--border-color);
+}
+
+.fill {
+    background-color: var(--bg-fill-color);
+}
+
+.fillFood {
+    background-color: var(--bg-food-color);
+}
+
+.gameOverPage {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    display: none;
+}
+
+#ifHighscore {
+    margin: var(--space-md);
+}
+
+.gameOverText {
+    word-spacing: -6rem;
+    font-size: 7rem;
+}
+#finalResult {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: var(--space-xs);
+    font-size: 1.5rem;
+}
+
+.finalResultListLi,
+#gameOverPageTopHighScore {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.finalResultLevel,
+.finalScore,
+#gameOverPageTopHighScore,
+#gameOverPageTopHighScore-text,
+#gameOverPageTopHighScore-highScore {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.finalScore-text,
+.finalResultLevel-text {
+    margin: var(--space-xs);
+}
+#ifHighscore {
+    display: none;
+}
+
+#gameOverPageTopHighScore {
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    top: var(--space-2xl);
+}
+
+#gameOverPageTopHighScore-text,
+#gameOverPageTopHighScore-highScore {
+    font-size: var(--space-xl);
+}
+
+.btn {
+    font-size: 1.2rem;
+    color: var(--text-primary-color);
+    background-color: var(--bg-secondary-color);
+    width: 10rem;
+    height: 4rem;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    transition: transform 0.1s ease-in-out 1ms;
+}
+
+.btn:hover {
+    transform: scale(0.98);
+}
+
+.btn:active {
+    transform: scale(1);
+}
+
+.gameStartPage {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1f1c1f81;
+    backdrop-filter: blur(4px);
+    display: flex;
+    gap: var(--space-md);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome {
+    font-size: 1.5rem;
+}
+
+.youWin {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--bg-secondary-color);
+    z-index: 10;
+    display: none;
+}
+#youWin-text {
+    text-align: center;
+    font-size: clamp(2.8rem, 5vw, 7rem);
+    line-height: 1.1;
+    word-spacing: normal;
+    max-width: 90%;
+}
+#congratulations {
+    text-align: center;
+    font-size: clamp(1.8rem, 3vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    position: static;
+}
+#allLevelCompleted-text {
+    text-align: center;
+    font-size: clamp(1rem, 2vw, 2rem);
+    line-height: 1.3;
+    max-width: 90%;
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 600px) {
+    #total-score,
+    .info-text,
+    #score,
+    #time {
+        font-size: 0.8rem;
+    }
+    .gameOverText {
+        font-size: 3.5rem;
+        word-spacing: -3rem;
+    }
+    #gameOverPageTopHighScore-text,
+    #gameOverPageTopHighScore-highScore {
+        font-size: 1.3rem;
+    }
+    .finalScore,
+    .finalScore-text,
+    .finalResultLevel-text,
+    .finalResultLevel {
+        font-size: 1rem;
+    }
+    .gameControlsInfoLi,
+    .gameRules-rule {
+        font-size: 0.6rem;
+    }
+    .welcome {
+        font-size: 0.6rem;
+    }
+    #tittle {
+        font-size: 0.5rem;
+    }
+
+    #congratulations {
+        font-size: 1rem;
+        line-height: 1.3;
+        max-width: 90vw;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    #allLevelCompleted-text {
+        font-size: 0.9rem;
+        line-height: 1.3;
+        max-width: 90vw;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    #youWin-text {
+        font-size: 2rem;
+        line-height: 1.2;
+        max-width: 90vw;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 1000px) {
+    .rulesNdControls {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .welcome {
+        font-size: 0.7rem;
+    }
+    .startGameBtn {
+        font-size: 0.7rem;
+        width: 8rem;
+        height: 3rem;
+    }
+    #tittle {
+        font-size: 1.5rem;
+    }
+    #congratulations {
+        font-size: 1.8rem;
+    }
+    #allLevelCompleted-text {
+        font-size: 1.2rem;
+    }
+    #youWin-text {
+        font-size: 4rem;
+        word-spacing: -3rem;
+    }
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Snake Game</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main>
+            <section>
+                <div class="container">
+                    <div class="resultBar">
+                        <div class="levelBoard">
+                            <h3 class="level-text PressStart2P">Level:</h3>
+                            <span id="level" class="PressStart2P">1</span>
+                        </div>
+                        <div class="scoreBoard">
+                            <div class="info">
+                                <h3 class="info-text">Total Score:</h3>
+                                <span id="total-score">0</span>
+                            </div>
+                            <div class="info">
+                                <h3 class="info-text">Current Score:</h3>
+                                <span id="score">0</span>
+                            </div>
+                            <div class="info">
+                                <h3 class="info-text">Time:</h3>
+                                <div id="time"><span id="minutes">00</span>:<span id="seconds">00</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="board">
+                        <div class="main-game-ground"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="gameStartPage">
+                    <div id="tittle" class="PressStart2P">SNAKE GAME</div>
+                    <div class="rulesNdControls">
+                        <ul id="gameRules">
+                        <li class="gameRules-rule PressStart2P">🍎 Eat food to gain points.</li>
+                        <li class="gameRules-rule PressStart2P">⭐ Every 5 points = Level Up.</li>
+                        <li class="gameRules-rule PressStart2P">⚡ Higher levels = Faster speed</li>
+                        <li class="gameRules-rule PressStart2P">💥 Don't hit the walls.</li>
+                    </ul>
+                    <ul id="gameControlsInfo">
+                        <li class="gameControlsInfoLi PressStart2P">⌨️ WASD or Arrow Keys</li>
+                        <li class="gameControlsInfoLi PressStart2P">🖱️ Move Mouse</li>
+                        <li class="gameControlsInfoLi PressStart2P">📱 Swipe</li>
+                    </ul>
+                    </div>
+                    
+                    <div class="welcome PressStart2P">Press START GAME to begin!</div>
+                    <button class="btn startGameBtn PressStart2P">START GAME</button>
+                </div>
+            </section>
+
+            <section>
+                <div class="gameOverPage">
+                    <div id="gameOverPageTopHighScore">
+                        <h3 id="gameOverPageTopHighScore-text" class="PressStart2P">High Score:</h3>
+                        <span id="gameOverPageTopHighScore-highScore" class="PressStart2P">0</span>
+                    </div>
+
+                    <div class="gameOverText PressStart2P">GAME OVER</div>
+                    <div id="finalResult">
+                        <p id="ifHighscore" class="PressStart2P">NEW HIGH SCORE!</p>
+                        <ul class="finalResultList">
+                            <li class="finalResultListLi">
+                                <h3 class="finalScore-text PressStart2P">TOTAL SCORE:</h3>
+                                <span class="finalScore PressStart2P">0</span>
+                            </li>
+
+                            <li class="finalResultListLi">
+                                <h3 class="finalResultLevel-text PressStart2P">LEVEL:</h3>
+                                <span class="finalResultLevel PressStart2P">1</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button class="btn resetGameBtn PressStart2P">PLAY AGAIN</button>
+                </div>
+            </section>
+
+            
+        </main>
+        <section>
+            <div class="youWin">
+                <div id="congratulations" class="PressStart2P">CONGRATULATIONS!</div>
+                <div id="youWin-text" class="PressStart2P">YOU WIN</div>
+                <div id="allLevelCompleted-text"class="PressStart2P">You Complete All Levels</div>
+            </div>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
